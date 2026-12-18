@@ -12,7 +12,7 @@ begin
   end if;
 
   update public.profiles
-  set city = 'Rossano', latitude = 39.58, longitude = 16.63, share_location = true
+  set city = 'Reggio calabria', latitude = 38.11, longitude = 15.64, share_location = true
   where id = demo_user_id;
 
   insert into public.books (owner_id, category_id, title, author, publication_year, description, cover_url, thumbnail_url, status)
